@@ -10,13 +10,14 @@
 import en from "./_locales/en/messages.json" with { type: "json" };
 import es from "./_locales/es/messages.json" with { type: "json" };
 import fr from "./_locales/fr/messages.json" with { type: "json" };
+import it from "./_locales/it/messages.json" with { type: "json" };
 import pt from "./_locales/pt/messages.json" with { type: "json" };
 
-/** @typedef {"fr" | "en" | "es" | "pt"} Locale */
+/** @typedef {"fr" | "en" | "es" | "it" | "pt"} Locale */
 /** @typedef {Record<string, { message: string, placeholders?: Record<string, { content: string }> }>} Messages */
 
 /** @type {Record<Locale, Messages>} */
-const MESSAGES = { fr, en, es, pt };
+const MESSAGES = { fr, en, es, it, pt };
 // Langue de X non traduite (allemand, arabe…) : l'anglais est le plus partagé.
 const FALLBACK = "en";
 
@@ -58,7 +59,7 @@ export function t(key, ...substitutions) {
 /**
  * Deux clés, ...One et ...Many, pour les pluriels. La forme suit les règles de
  * la langue (Intl.PluralRules) : 0 prend le singulier en français et en
- * portugais, le pluriel en anglais et en espagnol.
+ * portugais, le pluriel en anglais, en espagnol et en italien.
  * @param {string} key
  * @param {number} count
  */

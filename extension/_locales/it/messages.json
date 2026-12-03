@@ -1,0 +1,291 @@
+{
+  "extDescription": {
+    "message": "Sfoca l'odio su X mentre scorri: razzismo, minacce, insulti. In locale, sul tuo dispositivo.",
+    "description": "Description de la fiche"
+  },
+  "reveal": {
+    "message": "Mostra comunque",
+    "description": "Bouton sur un tweet masqué"
+  },
+  "rehide": {
+    "message": "Nascondi",
+    "description": "Bouton sous un tweet révélé"
+  },
+  "rehideLabel": {
+    "message": "Nascondi di nuovo",
+    "description": "Libellé accessible"
+  },
+  "notHate": {
+    "message": "Non è odio",
+    "description": "Bouton sous un tweet révélé"
+  },
+  "notHateTitle": {
+    "message": "Non nascondere più questo tipo di messaggio",
+    "description": "Infobulle"
+  },
+  "allowAccount": {
+    "message": "Autorizza @$HANDLE$",
+    "description": "Bouton sous un tweet révélé",
+    "placeholders": {
+      "handle": {
+        "content": "$1"
+      }
+    }
+  },
+  "allowAccountTitle": {
+    "message": "Non nascondere mai i post di questo account",
+    "description": "Infobulle"
+  },
+  "category_racism": {
+    "message": "Razzismo",
+    "description": "Filtre"
+  },
+  "category_racism_description": {
+    "message": "Insulti razzisti, «torna al tuo paese», xenofobia.",
+    "description": "Filtre"
+  },
+  "category_hate": {
+    "message": "Altri tipi di odio",
+    "description": "Filtre"
+  },
+  "category_hate_description": {
+    "message": "Religione, omofobia e transfobia, disabilità, sessismo.",
+    "description": "Filtre"
+  },
+  "category_threat": {
+    "message": "Minacce",
+    "description": "Filtre"
+  },
+  "category_threat_description": {
+    "message": "Minacce di morte, incitamenti alla violenza.",
+    "description": "Filtre"
+  },
+  "category_insult": {
+    "message": "Insulti",
+    "description": "Filtre"
+  },
+  "category_insult_description": {
+    "message": "Insulti rivolti a qualcuno.",
+    "description": "Filtre"
+  },
+  "category_profanity": {
+    "message": "Volgarità",
+    "description": "Filtre"
+  },
+  "category_profanity_description": {
+    "message": "Parolacce, anche non rivolte a qualcuno.",
+    "description": "Filtre"
+  },
+  "category_custom": {
+    "message": "Parola scelta",
+    "description": "Motif d'un mot perso"
+  },
+  "hudCountOne": {
+    "message": "$COUNT$ nascosto",
+    "description": "Compteur",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "hudCountMany": {
+    "message": "$COUNT$ nascosti",
+    "description": "Compteur",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "hudMove": {
+    "message": "Frecce della tastiera: sposta il contatore",
+    "description": "Compteur"
+  },
+  "popupSubtitle": {
+    "message": "Filtro locale per X",
+    "description": "Popup"
+  },
+  "popupToggle": {
+    "message": "Attiva o disattiva Voyou",
+    "description": "Popup"
+  },
+  "popupOn": {
+    "message": "Attivo su x.com",
+    "description": "Popup"
+  },
+  "popupOff": {
+    "message": "Disattivato: non viene nascosto nulla",
+    "description": "Popup"
+  },
+  "popupNoAccess": {
+    "message": "Nessun accesso a x.com: non viene nascosto nulla",
+    "description": "Popup"
+  },
+  "popupGrant": {
+    "message": "Consenti l'accesso a x.com",
+    "description": "Popup"
+  },
+  "popupGrantHint": {
+    "message": "Poi ricarica le schede di X.",
+    "description": "Popup"
+  },
+  "popupHide": {
+    "message": "Nascondi",
+    "description": "Popup"
+  },
+  "popupSensitivity": {
+    "message": "Sensibilità",
+    "description": "Popup"
+  },
+  "sensitivity_low": {
+    "message": "Permissiva",
+    "description": "Popup"
+  },
+  "sensitivity_medium": {
+    "message": "Equilibrata",
+    "description": "Popup"
+  },
+  "sensitivity_high": {
+    "message": "Rigorosa",
+    "description": "Popup"
+  },
+  "popupSensitivityHint": {
+    "message": "Rigorosa nasconde più messaggi, con più errori possibili.",
+    "description": "Popup"
+  },
+  "popupCustom": {
+    "message": "Parole da nascondere",
+    "description": "Popup"
+  },
+  "popupCustomHint": {
+    "message": "Una parola o un'espressione per riga (fino a $TERMS$ righe di $LENGTH$ caratteri). Sempre nascoste, compresi i plurali in -s e -es.",
+    "description": "Popup",
+    "placeholders": {
+      "terms": {
+        "content": "$1"
+      },
+      "length": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupAllowed": {
+    "message": "Account autorizzati",
+    "description": "Popup"
+  },
+  "popupAllowedHint": {
+    "message": "Un account per riga. I loro post non vengono mai nascosti.",
+    "description": "Popup"
+  },
+  "popupAllowedPlaceholder": {
+    "message": "@account",
+    "description": "Popup"
+  },
+  "popupMuted": {
+    "message": "Regole ignorate",
+    "description": "Popup"
+  },
+  "popupMutedHint": {
+    "message": "Disattivate con «Non è odio».",
+    "description": "Popup"
+  },
+  "popupMutedRestore": {
+    "message": "Riattiva",
+    "description": "Popup"
+  },
+  "mutedTerm": {
+    "message": "$CATEGORY$: «$TERM$»",
+    "description": "Règle ignorée : un mot",
+    "placeholders": {
+      "category": {
+        "content": "$1"
+      },
+      "term": {
+        "content": "$2"
+      }
+    }
+  },
+  "mutedPattern": {
+    "message": "$CATEGORY$: espressione ($LANGUAGE$)",
+    "description": "Règle ignorée : une tournure, et la langue de sa liste",
+    "placeholders": {
+      "category": {
+        "content": "$1"
+      },
+      "language": {
+        "content": "$2"
+      }
+    }
+  },
+  "mutedPatternAnyLanguage": {
+    "message": "$CATEGORY$: espressione (tutte le lingue)",
+    "description": "Règle ignorée : une tournure valable dans toutes les langues",
+    "placeholders": {
+      "category": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupStats": {
+    "message": "Ultimi $DAYS$ giorni",
+    "description": "Popup",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupStatsTotalOne": {
+    "message": "$COUNT$ messaggio nascosto",
+    "description": "Popup",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupStatsTotalMany": {
+    "message": "$COUNT$ messaggi nascosti",
+    "description": "Popup",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupStatsEmpty": {
+    "message": "Nulla di nascosto negli ultimi $DAYS$ giorni.",
+    "description": "Popup",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupFooter": {
+    "message": "Tutto resta sul tuo dispositivo. Voyou non segnala e non blocca nessuno.",
+    "description": "Popup"
+  },
+  "hudOpen": {
+    "message": "Apri le impostazioni di Voyou",
+    "description": "Module flottant"
+  },
+  "panelClose": {
+    "message": "Riduci",
+    "description": "Module flottant"
+  },
+  "panelPage": {
+    "message": "In questa pagina: $HIDDEN$",
+    "description": "Module flottant",
+    "placeholders": {
+      "hidden": {
+        "content": "$1"
+      }
+    }
+  },
+  "hiddenTitle": {
+    "message": "Nascosto da Voyou",
+    "description": "Titre de l'onglet quand le post ou le profil ouvert est masqué"
+  }
+}
