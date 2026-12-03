@@ -15,7 +15,7 @@ Le Chrome Web Store et Edge la lisent dans le paquet : c'est le message `extDesc
 Pour vérifier les longueurs :
 
 ```bash
-node -e 'for (const l of ["fr", "en", "es", "pt"]) console.log(l, [...require(`./extension/_locales/${l}/messages.json`).extDescription.message].length)'
+node -e 'for (const l of ["fr", "en", "es", "it", "pt"]) console.log(l, [...require(`./extension/_locales/${l}/messages.json`).extDescription.message].length)'
 ```
 
 ## Description détaillée

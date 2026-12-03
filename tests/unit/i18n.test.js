@@ -23,7 +23,7 @@ const locales = Object.fromEntries(
 const { fr } = locales;
 
 test("chaque langue a exactement les clés du français", () => {
-  assert.deepEqual(Object.keys(locales).sort(), ["en", "es", "fr", "pt"]);
+  assert.deepEqual(Object.keys(locales).sort(), ["en", "es", "fr", "it", "pt"]);
   for (const [locale, messages] of Object.entries(locales)) {
     assert.deepEqual(Object.keys(messages).sort(), Object.keys(fr).sort(), locale);
   }
@@ -50,6 +50,7 @@ test("la langue de X choisit celle de l'interface, l'anglais pour les autres", (
   assert.equal(pickLocale("fr-FR"), "fr");
   assert.equal(pickLocale("pt-BR"), "pt");
   assert.equal(pickLocale("es-419"), "es");
+  assert.equal(pickLocale("it-IT"), "it");
   assert.equal(pickLocale("en_GB"), "en");
   assert.equal(pickLocale("de"), "en");
   assert.equal(pickLocale(""), "en");
@@ -68,13 +69,14 @@ test("t() remplace les paramètres dans l'ordre déclaré", () => {
   assert.equal(t("cle-inconnue"), "cle-inconnue");
 });
 
-test("pluriel : 0 au singulier en français et en portugais, au pluriel en anglais et en espagnol", () => {
+test("pluriel : 0 au singulier en français et en portugais, au pluriel en anglais, en espagnol et en italien", () => {
   /** @type {Record<string, string[]>} forme attendue pour 0, 1 et 2 */
   const forms = {
     fr: ["One", "One", "Many"],
     pt: ["One", "One", "Many"],
     en: ["Many", "One", "Many"],
     es: ["Many", "One", "Many"],
+    it: ["Many", "One", "Many"],
   };
   for (const [locale, expected] of Object.entries(forms)) {
     setLocale(locale);
@@ -84,6 +86,8 @@ test("pluriel : 0 au singulier en français et en portugais, au pluriel en angla
   }
   setLocale("es");
   assert.equal(plural("hudCount", 0), "0 ocultos");
+  setLocale("it");
+  assert.equal(plural("hudCount", 0), "0 nascosti");
   setLocale("fr");
   assert.equal(plural("hudCount", 0), "0 masqué");
   assert.equal(plural("popupStatsTotal", 2), "2 messages masqués");

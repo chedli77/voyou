@@ -25,7 +25,7 @@ Firefox n'installe durablement que des modules signés par Mozilla. Le zip Firef
 
 Pour essayer la version en cours de développement, clone le dépôt (`git clone https://github.com/chedli77/voyou.git`) et charge le dossier `extension/` de la même façon.
 
-Sur X, un petit module en bas à droite affiche combien de messages sont masqués. Tu le déplaces en le faisant glisser. Un clic dessus l'agrandit en panneau de réglages : ce qu'il faut masquer, la sensibilité, tes propres mots à masquer, les comptes à ne jamais masquer, et les infos de la page et des 7 derniers jours. On le réduit d'un clic, avec Échap ou en cliquant à côté. Le même panneau s'ouvre depuis l'icône Voyou de la barre d'outils. L'interface parle la langue que tu as choisie dans X (français, anglais, espagnol ou portugais, l'anglais pour les autres) et suit son thème clair ou sombre.
+Sur X, un petit module en bas à droite affiche combien de messages sont masqués. Tu le déplaces en le faisant glisser. Un clic dessus l'agrandit en panneau de réglages : ce qu'il faut masquer, la sensibilité, tes propres mots à masquer, les comptes à ne jamais masquer, et les infos de la page et des 7 derniers jours. On le réduit d'un clic, avec Échap ou en cliquant à côté. Le même panneau s'ouvre depuis l'icône Voyou de la barre d'outils. L'interface parle la langue que tu as choisie dans X (français, anglais, espagnol, italien ou portugais, l'anglais pour les autres) et suit son thème clair ou sombre.
 
 ## Ce qu'on peut masquer
 
@@ -82,7 +82,7 @@ extension/            l'extension telle qu'elle est publiée
   detection/          le détecteur : score.js, normalize.js, categories.js, une liste JSON par langue
   ui/                 le panneau de réglages, partagé par le module flottant et la popup
   popup/              la popup de la barre d'outils
-  _locales/           textes de l'interface (fr, en, es, pt)
+  _locales/           textes de l'interface (fr, en, es, it, pt)
   settings.js         lecture et validation des réglages, partagées par la popup et la page
   stats.js            compteurs locaux de messages masqués
 tests/detection/      cas de test du détecteur (un fichier par langue), évaluation et tests de robustesse
@@ -99,7 +99,7 @@ Les signalements sont aussi utiles que le code : un message masqué à tort ou u
 
 ## In English
 
-Voyou is a Chrome extension that blurs racist and hateful posts on X while you scroll, entirely on your device: no server, no account, no data sent anywhere. It never reports or blocks anyone. You choose what to hide: racism, other hate, threats, insults, profanity. Rules cover French, English, Spanish, Portuguese, Italian, German and Arabic, and the interface is available in English, Spanish and Portuguese. The Chrome Web Store listing is under review: meanwhile, unzip the Chrome zip of the [latest release](https://github.com/chedli77/voyou/releases/latest) and load it as an unpacked extension. Issues and pull requests in English are welcome.
+Voyou is a Chrome extension that blurs racist and hateful posts on X while you scroll, entirely on your device: no server, no account, no data sent anywhere. It never reports or blocks anyone. You choose what to hide: racism, other hate, threats, insults, profanity. Rules cover French, English, Spanish, Portuguese, Italian, German and Arabic, and the interface is available in English, Spanish, Italian and Portuguese. The Chrome Web Store listing is under review: meanwhile, unzip the Chrome zip of the [latest release](https://github.com/chedli77/voyou/releases/latest) and load it as an unpacked extension. Issues and pull requests in English are welcome.
 
 ## Licence
 
